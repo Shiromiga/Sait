@@ -40,6 +40,7 @@
 ```html
 <img src="images/photo.jpg" alt="Фотография учителя" width="240">
 ```
+asdas
 
 ## Структура
 
